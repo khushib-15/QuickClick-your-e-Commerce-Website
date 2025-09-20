@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY SHOPPING STORE</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/17d4071157.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <section id="header">
+            <a href="#"><img src="images\logo.png" alt="logo" width="80px"></a>
+        <div>
+            <ul id="navbar">
+                <a href="#"><i id="cross" class="fa-solid fa-xmark"></i></a>
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="shop.html">shop</a></li>
+                <li><a href="blog.html">blog</a></li>
+                <li><a href="about.html">about</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><a href="cart.html"><i id="bag" class="fa-solid fa-cart-shopping"></i></a></li>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <section id="prodetails" class="section-p1">
+        <div class="single">
+            <img src="" id="MainImg" alt="Main Product Image">
+            <div class="small-img-grp" id="smallImgContainer">
+                <!-- Small images will be dynamically added here -->
+            </div>
+        </div>
+        <div class="details">
+            <h4 id="productName"></h4>
+            <h3 id="productCategory"></h3>
+            <h2 id="productPrice"></h2>
+            <select id="productSize">
+                <option>Select Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+                <option>XXL</option>
+            </select>
+            <input type="number" id="productQuantity" value="1">
+            <button class="normal">Add to Cart</button>
+            <h4>Product Details</h4>
+            <p id="productDescription"></p>
+        </div>
+    </section>
+    
+    <section id="newsletter" class="section-p1">
+        <div class="text">
+            <h1>Stay Updated with Our Latest Deals!</h1>
+            <p>Subscribe now to Join our newsletter and enjoy early access to <span> sales and special rewards</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="Type your email-id">
+            <button class="normal">Sign in</button>
+        </div>
+    </section>
+
+    <section id="product1" class="p-1">
+        <h2>Featured Products</h2>
+        <p>Best sellers</p>
+        <div class="container">
+            <div class="item">
+                <img src="images\P-51.png" alt="" height="400px">
+                <div class="des">
+                    <h4>FABLE STREET</h4>
+                    <p>Mini skirts</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 1296</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+            <div class="item">
+                <img src="images\P-61.png" alt="" height="400px">
+                <div class="des">
+                    <h4>H&M</h4>
+                    <p> Classic Printed shirt</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 1296</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+            <div class="item">
+                <img src="images\P-71.png" alt="" height="400px">
+                <div class="des">
+                    <h4>ATHENA</h4>
+                    <p>Cotton Shirt Dress</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 1296</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+            <div class="item">
+                <img src="images\P-81.png" alt="" height="400px">
+                <div class="des">
+                    <h4>STYLE CAST</h4>
+                    <p>Floral Printed Maxi Dress</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 1149</h4>
+                </div>
+                <a href="#"><i class="fa-solid fa-cart-shopping cart"></i></a>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="column">
+            <img src="images/logo.png" width="80px" >
+            <h3>Contact</h3>
+            <p><b>Address:</b>Khasra No 6/21,Sampka, Jamalpur, Pataudi, Gurugram, Haryana</p>
+            <p><b>Phone No:</b>+012345678</p>
+            <p><b>Working Hours:</b>10:00-18:00, MON-SAT</p>
+            <div class="follow">
+                <h3>Follow Us</h3>
+                <div class="icon">
+                    <i class="fab fa-facebook fb"></i>
+                    <i class="fab fa-twitter twitter"></i>
+                    <i class="fab fa-instagram insta"></i>
+                    <i class="fab fa-youtube utube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="column colm-2">
+            <h3>About</h3>
+            <a href="#">About us</a>
+            <a href="#">Privacy Policy </a>
+            <a href="#">Terms and Conditions</a>
+            <a href="#">Contact us</a>
+            <a href="#">Delivery information</a>
+            <a href="#">Protocols</a>
+        </div>
+        <div class="column colm-2">
+            <h3>My Account</h3>
+            <a href="#">Go to Cart</a>
+            <a href="#">Wishlist </a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+            <a href="#">Sign In</a>
+        </div>
+        <div class="column install">
+            <h3>INSTALL APP</h3>
+            <p>From Google Play Store <i class="fa-brands fa-google-play"></i></p>
+            <p>Secured Payment Gateways</p>
+            <img src="images/pay.png" alt="">  
+        </div>
+        <div class="copyright">
+            <p> Copyright © 2012 - 2024 TermsFeed®. All rights reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        var MainImg = document.getElementById("MainImg");
+        var smallimg = document.getElementsByClassName("small-img");
+    
+        for (var i = 0; i < smallimg.length; i++) {
+            smallimg[i].onclick = function() {
+                MainImg.src = this.src;  // 'this' refers to the current small-img element clicked
+            };
+        }
+    </script>
+    
+    <script src="script.js"></script>
+    <script src="new.js"></script>
+
+</body>
+</html>
